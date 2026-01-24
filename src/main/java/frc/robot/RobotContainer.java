@@ -5,9 +5,8 @@
 package frc.robot;
 
 import frc.robot.Constants.OperatorConstants;
-import frc.robot.commands.Autos;
-import frc.robot.commands.ExampleCommand;
-import frc.robot.subsystems.ExampleSubsystem;
+// import frc.robot.commands.Autos;
+// import frc.robot.commands.ExampleCommand;
 import frc.robot.subsystems.Shooter;
 import edu.wpi.first.epilogue.Logged;
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
@@ -46,13 +45,27 @@ public class RobotContainer {
    * joysticks}.
    */
   private void configureBindings() {
-    SmartDashboard.putData("set voltage 8V", shooter.setVoltage(8));
-    SmartDashboard.putData("set voltage 9V", shooter.setVoltage(9));
-    SmartDashboard.putData("set voltage 10V", shooter.setVoltage(10));
-    SmartDashboard.putData("set voltage 11V", shooter.setVoltage(11));
-    SmartDashboard.putData("set voltage 12V", shooter.setVoltage(12));
-    SmartDashboard.putData("set velocity 5", shooter.moveAtVelocityCommand(5));
-    SmartDashboard.putData("set velocity 4.6", shooter.moveAtVelocityCommand(4.6));
+    //Glass Shooter buttons
+      SmartDashboard.putData("set voltage 0V", shooter.setVoltage(0));
+      SmartDashboard.putData("set voltage 8V", shooter.setVoltage(8));
+      SmartDashboard.putData("set voltage 9V", shooter.setVoltage(9));
+      SmartDashboard.putData("set voltage 10V", shooter.setVoltage(10));
+      SmartDashboard.putData("set voltage 11V", shooter.setVoltage(11));
+      SmartDashboard.putData("set voltage 12V", shooter.setVoltage(12));
+      // SmartDashboard.putData("set velocity 5", shooter.moveAtVelocityCommand(5));
+      // SmartDashboard.putData("set velocity 4.6", shooter.moveAtVelocityCommand(4.6));
+      // SmartDashboard.putData("set velocity 25 rps", shooter.moveAtVelocityCommand(25));
+      // SmartDashboard.putData("set velocity 50 rps", shooter.moveAtVelocityCommand(50));
+      SmartDashboard.putData("trench shot, set velocity 51 rps", shooter.moveAtVelocityCommand(51)); //Trench shot estimate
+      // SmartDashboard.putData("set velocity 52 rps", shooter.moveAtVelocityCommand(52));
+      // SmartDashboard.putData("set velocity 53 rps", shooter.moveAtVelocityCommand(53));
+      // SmartDashboard.putData("set velocity 54 rps", shooter.moveAtVelocityCommand(54));
+      // SmartDashboard.putData("set velocity 55 rps", shooter.moveAtVelocityCommand(55));
+      // SmartDashboard.putData("set velocity 57 rps", shooter.moveAtVelocityCommand(57));
+      // SmartDashboard.putData("set velocity 60 rps", shooter.moveAtVelocityCommand(60));
+      SmartDashboard.putData("set velocity 65 rps", shooter.moveAtVelocityCommand(65));
+
+
   }
 
   /**
